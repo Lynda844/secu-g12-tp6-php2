@@ -1,0 +1,45 @@
+/* ===== style.css : feuille de style commune du TP6 ===== */
+* { box-sizing: border-box; }
+
+body { font-family: Arial, Helvetica, sans-serif; background: #f4f6f8; margin: 0; padding: 30px 15px; color: #222; }
+
+/* Carte centrale */
+.container { max-width: 760px; margin: 0 auto; background: #fff; border: 1px solid #ddd; }
+
+/* Tableau */
+table { width: 100%; border-collapse: collapse; }
+th { background: #007bbd; color: #fff; padding: 12px 10px; text-align: left; }
+.row td { padding: 12px 10px; border-bottom: 1px solid #e5e5e5; }
+
+/* Classes de colonnes imposées par l'énoncé */
+.col_number { text-align: center; width: 70px; }   /* N° et Points */
+.col_text   { text-align: left; }                  /* Nom et Prénom */
+.col_chkbox { text-align: center; width: 70px; }   /* Case à cocher */
+
+/* Résumé : nombre de lignes (p1) et total des points (p3) */
+.resume { display: flex; justify-content: space-between; padding: 12px 10px; background: #efefef; font-size: 14px; }
+
+/* Boutons */
+.boutons { display: flex; justify-content: flex-end; gap: 8px; padding: 16px; }
+.btn { display: inline-block; padding: 8px 12px; border: none; color: #fff; font-size: 13px;
+       font-weight: bold; text-decoration: none; cursor: pointer; font-family: inherit; }
+.btn:focus-visible { outline: 3px solid #007bbd; outline-offset: 2px; }
+.btn-console   { background: #bb8f00; }
+.btn-supprimer { background: #ff0000; }
+.btn-ajouter   { background: #00b500; }
+.btn-annuler   { background: #777; }
+.btn-retour    { background: #007bbd; }
+
+/* Formulaires */
+.titre { margin: 0; padding: 18px 16px; font-size: 20px; }
+.formulaire { padding: 10px 16px 24px; }
+.formulaire label { display: block; margin-top: 14px; font-weight: bold; }
+.formulaire input[type="text"], .formulaire input[type="number"] {
+    width: 100%; padding: 9px; margin-top: 5px; border: 1px solid #aaa; font-size: 15px; }
+.formulaire .boutons { padding: 22px 0 0; }
+
+/* Messages d'erreur */
+.message { margin: 0 16px 12px; padding: 10px; background: #ffe5e5; color: #a00000; }
+
+/* Affichage JSON */
+pre { margin: 0; padding: 16px; background: #1e1e1e; color: #9cdcfe; overflow-x: auto; white-space: pre-wrap; font-size: 13px; }
